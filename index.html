@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#351638">
+<title>Year-End Party | Yoga Girls Reunion</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at top, #78416d 0%, transparent 55%),
+    linear-gradient(145deg, #20132f, #512347 55%, #21142e);
+  overflow-x: hidden;
+}
+
+.page {
+  max-width: 650px;
+  margin: auto;
+  padding: 30px 18px 45px;
+  position: relative;
+}
+
+.decor {
+  font-size: 25px;
+  letter-spacing: 12px;
+  margin: 10px 0 24px;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(35px, 9vw, 57px);
+  color: #ffe2bb;
+  margin: 10px 0;
+  line-height: 1.1;
+  text-shadow: 0 0 22px #ffb5d9;
+}
+
+.subtitle {
+  font-size: 17px;
+  color: #ffd9ef;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.lotus {
+  font-size: 65px;
+  margin: 12px 0;
+}
+
+.message {
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-style: italic;
+  color: #ffe4f3;
+  margin: 15px 0 30px;
+}
+
+.event-date {
+  font-size: 23px;
+  font-weight: bold;
+  color: #ffdfad;
+  margin: 12px 0;
+}
+
+.event-info {
+  font-size: 16px;
+  line-height: 2;
+  color: #ffe8f5;
+}
+
+.countdown-title {
+  font-size: 16px;
+  letter-spacing: 5px;
+  color: #ffd2e9;
+  margin: 35px 0 18px;
+}
+
+.timer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.time-box {
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,220,240,0.35);
+  border-radius: 15px;
+  padding: 20px 5px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.number {
+  font-size: clamp(30px, 8vw, 48px);
+  font-weight: bold;
+  color: #fff0c9;
+  font-variant-numeric: tabular-nums;
+}
+
+.unit {
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-top: 8px;
+  color: #ffd5ec;
+}
+
+.dress {
+  margin-top: 35px;
+  padding: 22px 12px;
+  background: rgba(255,255,255,0.09);
+  border-radius: 18px;
+}
+
+.dress h2 {
+  color: #ffdfad;
+  font-size: 19px;
+}
+
+.colours {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin: 20px 0 10px;
+}
+
+.colour-item {
+  font-size: 32px;
+}
+
+.colour-item span {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 1px;
+  margin-top: 5px;
+}
+
+.footer {
+  color: #f5cce3;
+  margin-top: 30px;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.share {
+  margin-top: 25px;
+  padding: 15px 28px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #f7a7cf, #ffdbad);
+  color: #44203f;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+@media(max-width: 380px) {
+  .timer { gap: 5px; }
+  .time-box { padding: 15px 2px; }
+  .unit { font-size: 9px; letter-spacing: 1px; }
+}
+</style>
+</head>
+
+<body>
+<main class="page">
+
+  <div class="decor">🎄 ✨ 🥂 ✨ 🎄</div>
+
+  <div class="lotus">🧘‍♀️</div>
+
+  <h1>YEAR-END<br>PARTY</h1>
+
+  <div class="subtitle">YOGA GIRLS REUNION</div>
+
+  <div class="message">
+    Good Friends · Good Vibes · Great Memories
+  </div>
+
+  <div class="decor">❄️ ✨ 🎁 ✨ ❄️</div>
+
+  <div class="event-date">
+    📅 19 DECEMBER 2026
+  </div>
+
+  <div class="event-info">
+    🕕 6:00 PM – 10:00 PM<br>
+    📍 CEO, SS2
+  </div>
+
+  <div class="countdown-title">
+    THE PARTY COUNTDOWN
+  </div>
+
+  <div class="timer">
+    <div class="time-box">
+      <div class="number" id="days">00</div>
+      <div class="unit">DAYS</div>
+    </div>
+
+    <div class="time-box">
+      <div class="number" id="hours">00</div>
+      <div class="unit">HOURS</div>
+    </div>
+
+    <div class="time-box">
+      <div class="number" id="minutes">00</div>
+      <div class="unit">MINS</div>
+    </div>
+
+    <div class="time-box">
+      <div class="number" id="seconds">00</div>
+      <div class="unit">SECS</div>
+    </div>
+  </div>
+
+  <div class="dress">
+    <h2>🌈 DRESS CODE 🌈</h2>
+    <p>Wear your favourite festive colour!</p>
+
+    <div class="colours">
+      <div class="colour-item">🔴<span>RED</span></div>
+      <div class="colour-item">🟢<span>GREEN</span></div>
+      <div class="colour-item">🟡<span>YELLOW</span></div>
+      <div class="colour-item">🟠<span>ORANGE</span></div>
+    </div>
+  </div>
+
+  <div class="footer">
+    🎅 Stretch a little, laugh a lot! 🎅<br>
+    Eat · Drink · Celebrate · Repeat! 🥂<br><br>
+    Can't wait to see all the ladies! ❤️
+  </div>
+
+  <button class="share" onclick="shareParty()">
+    💌 SHARE WITH THE GIRLS
+  </button>
+
+</main>
+
+<script>
+const partyDate = new Date("2026-12-19T18:00:00+08:00").getTime();
+
+function updateCountdown() {
+  const now = Date.now();
+  const distance = partyDate - now;
+
+  if (distance <= 0) {
+    ["days", "hours", "minutes", "seconds"].forEach(id => {
+      document.getElementById(id).textContent = "00";
+    });
+    document.querySelector(".countdown-title").textContent =
+      "🎉 IT'S PARTY TIME! 🎉";
+    return;
+  }
+
+  const days = Math.floor(distance / 86400000);
+  const hours = Math.floor((distance % 86400000) / 3600000);
+  const minutes = Math.floor((distance % 3600000) / 60000);
+  const seconds = Math.floor((distance % 60000) / 1000);
+
+  document.getElementById("days").textContent = String(days).padStart(2, "0");
+  document.getElementById("hours").textContent = String(hours).padStart(2, "0");
+  document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
+  document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+function shareParty() {
+  const shareData = {
+    title: "Ladies' Year-End Party 2026",
+    text: "🎄🥂 Girls!! Check out our live countdown! See you on 19 December at CEO, SS2! ❤️",
+    url: window.location.href
+  };
+
+  if (navigator.share) {
+    navigator.share(shareData).catch(() => {});
+  } else {
+    window.open(
+      "https://wa.me/?text=" +
+      encodeURIComponent(shareData.text + " " + shareData.url),
+      "_blank"
+    );
+  }
+}
+</script>
+</body>
+</html>
