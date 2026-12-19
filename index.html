@@ -1,11 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#351638">
-<title>Year-End Party | Yoga Ladies Reunion</title>
+<title>Christmas Wonderland | Ladies' Year-End Party</title>
 
 <style>
 * { box-sizing: border-box; }
@@ -17,96 +16,113 @@ body {
   color: white;
   text-align: center;
   background:
-    radial-gradient(ellipse at top, #78416d 0%, transparent 55%),
-    linear-gradient(145deg, #20132f, #512347 55%, #21142e);
+    radial-gradient(ellipse at top, #a64e91, transparent 60%),
+    linear-gradient(145deg, #25132f, #71345e 55%, #21142e);
   overflow-x: hidden;
+}
+
+#snow {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 10;
 }
 
 .page {
   max-width: 650px;
   margin: auto;
-  padding: 30px 18px 45px;
+  padding: 25px 18px 45px;
   position: relative;
+  z-index: 2;
 }
 
-.decor {
-  font-size: 25px;
-  letter-spacing: 12px;
-  margin: 10px 0 24px;
+.lights {
+  display: flex;
+  justify-content: space-around;
+  font-size: 23px;
+  margin-bottom: 20px;
+  animation: glow 2s infinite alternate;
 }
+
+@keyframes glow {
+  from { opacity: .65; }
+  to { opacity: 1; filter: drop-shadow(0 0 10px gold); }
+}
+
+.lotus { font-size: 65px; margin: 15px 0; }
 
 h1 {
   font-family: Georgia, serif;
-  font-size: clamp(35px, 9vw, 57px);
-  color: #ffe2bb;
-  margin: 10px 0;
-  line-height: 1.1;
-  text-shadow: 0 0 22px #ffb5d9;
+  font-size: clamp(38px, 10vw, 62px);
+  line-height: 1.08;
+  color: #ffe5f4;
+  margin: 12px 0;
+  text-shadow: 0 0 20px #ff9ed5;
 }
 
 .subtitle {
-  font-size: 17px;
-  color: #ffd9ef;
-  letter-spacing: 2px;
-  margin-bottom: 25px;
-}
-
-.lotus {
-  font-size: 65px;
-  margin: 12px 0;
+  color: #ffdfad;
+  font-size: 16px;
+  letter-spacing: 4px;
+  margin: 18px 0;
 }
 
 .message {
   font-family: Georgia, serif;
-  font-size: 19px;
   font-style: italic;
-  color: #ffe4f3;
-  margin: 15px 0 30px;
+  color: #ffe2f3;
+  font-size: 18px;
+  margin: 20px 0;
 }
 
+.decor { font-size: 25px; margin: 20px 0; }
+
 .event-date {
-  font-size: 23px;
+  font-size: 24px;
   font-weight: bold;
   color: #ffdfad;
-  margin: 12px 0;
+  margin: 18px 0;
 }
 
 .event-info {
-  font-size: 16px;
+  font-size: 17px;
   line-height: 2;
   color: #ffe8f5;
 }
 
 .countdown-title {
-  font-size: 16px;
-  letter-spacing: 5px;
-  color: #ffd2e9;
+  color: #ffdcf0;
+  letter-spacing: 4px;
+  font-size: 15px;
   margin: 35px 0 18px;
 }
 
 .timer {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 10px;
+  gap: 9px;
 }
 
 .time-box {
-  background: rgba(255,255,255,0.12);
-  border: 1px solid rgba(255,220,240,0.35);
-  border-radius: 15px;
-  padding: 20px 5px;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+  background: rgba(255,255,255,.13);
+  border: 1px solid rgba(255,220,240,.5);
+  border-radius: 17px;
+  padding: 20px 3px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.2);
+  backdrop-filter: blur(5px);
 }
 
 .number {
-  font-size: clamp(30px, 8vw, 48px);
+  font-size: clamp(29px, 8vw, 48px);
   font-weight: bold;
   color: #fff0c9;
   font-variant-numeric: tabular-nums;
 }
 
 .unit {
-  font-size: 11px;
+  font-size: 10px;
   letter-spacing: 2px;
   margin-top: 8px;
   color: #ffd5ec;
@@ -115,77 +131,95 @@ h1 {
 .dress {
   margin-top: 35px;
   padding: 22px 12px;
-  background: rgba(255,255,255,0.09);
-  border-radius: 18px;
+  background: rgba(255,255,255,.10);
+  border-radius: 20px;
 }
 
 .dress h2 {
   color: #ffdfad;
-  font-size: 19px;
+  font-family: Georgia, serif;
 }
 
 .colours {
   display: flex;
   justify-content: center;
-  gap: 18px;
+  gap: 20px;
   flex-wrap: wrap;
-  margin: 20px 0 10px;
+  margin: 20px 0;
 }
 
-.colour-item {
-  font-size: 32px;
-}
+.colour-item { font-size: 32px; }
 
 .colour-item span {
   display: block;
   font-size: 11px;
-  letter-spacing: 1px;
   margin-top: 5px;
+  letter-spacing: 1px;
+}
+
+.music-btn, .share-btn {
+  border: none;
+  border-radius: 30px;
+  padding: 14px 24px;
+  margin: 12px 5px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  background: linear-gradient(90deg,#f6a8d4,#ffe1a9);
+  color: #49213e;
+}
+
+.music-btn:active, .share-btn:active {
+  transform: scale(.96);
 }
 
 .footer {
-  color: #f5cce3;
-  margin-top: 30px;
-  line-height: 1.7;
+  color: #fbd5e9;
+  margin-top: 25px;
+  line-height: 1.8;
   font-size: 14px;
 }
 
-.share {
-  margin-top: 25px;
-  padding: 15px 28px;
-  border: none;
-  border-radius: 30px;
-  background: linear-gradient(90deg, #f7a7cf, #ffdbad);
-  color: #44203f;
-  font-size: 15px;
-  font-weight: bold;
-  cursor: pointer;
+#celebration {
+  display: none;
+  font-size: 23px;
+  color: #ffe1a9;
+  margin: 20px 0;
+  animation: glow 1s infinite alternate;
 }
 
-@media(max-width: 380px) {
+@media(max-width:380px) {
   .timer { gap: 5px; }
   .time-box { padding: 15px 2px; }
-  .unit { font-size: 9px; letter-spacing: 1px; }
+  .unit { font-size: 9px; }
 }
 </style>
 </head>
 
 <body>
+
+<canvas id="snow"></canvas>
+
 <main class="page">
 
-  <div class="decor">🎄 ✨ 🥂 ✨ 🎄</div>
+  <div class="lights">
+    <span>✨</span><span>🎄</span><span>⭐</span>
+    <span>🎀</span><span>🎄</span><span>✨</span>
+  </div>
+
+  <div class="decor">🎅🏻 ❄️ 🎁 ❄️ 🎅🏻</div>
 
   <div class="lotus">🧘‍♀️</div>
 
   <h1>YEAR-END<br>PARTY</h1>
 
-  <div class="subtitle">YOGA LADIES REUNION</div>
+  <div class="subtitle">YOGA GIRLS REUNION</div>
 
   <div class="message">
     Good Friends · Good Vibes · Great Memories
   </div>
 
-  <div class="decor">❄️ ✨ 🎁 ✨ ❄️</div>
+  <div class="decor">🎄 ✨ 🥂 ✨ 🎄</div>
 
   <div class="event-date">
     📅 19 DECEMBER 2026
@@ -197,10 +231,11 @@ h1 {
   </div>
 
   <div class="countdown-title">
-    THE PARTY COUNTDOWN
+    ✨ COUNTDOWN TO PARTY TIME ✨
   </div>
 
   <div class="timer">
+
     <div class="time-box">
       <div class="number" id="days">00</div>
       <div class="unit">DAYS</div>
@@ -220,10 +255,18 @@ h1 {
       <div class="number" id="seconds">00</div>
       <div class="unit">SECS</div>
     </div>
+
+  </div>
+
+  <div id="celebration">
+    🎉 IT'S PARTY TIME!! 🎉<br>
+    Let's eat, drink & celebrate! 🥂
   </div>
 
   <div class="dress">
+
     <h2>🌈 DRESS CODE 🌈</h2>
+
     <p>Wear your favourite festive colour!</p>
 
     <div class="colours">
@@ -232,33 +275,51 @@ h1 {
       <div class="colour-item">🟡<span>YELLOW</span></div>
       <div class="colour-item">🟠<span>ORANGE</span></div>
     </div>
+
   </div>
 
+  <div class="decor">🎄 🎁 ❄️ 🎁 🎄</div>
+
+  <button class="music-btn" id="musicButton" onclick="toggleMusic()">
+    🎵 PLAY CHRISTMAS BELLS
+  </button>
+
   <div class="footer">
-    🎅 Stretch a little, laugh a lot! 🎅<br>
+    🎅 Stretch a little, laugh a lot!<br>
     Eat · Drink · Celebrate · Repeat! 🥂<br><br>
     Can't wait to see all the ladies! ❤️
   </div>
 
-  <button class="share" onclick="shareParty()">
-    💌 SHARE WITH THE LADEIS
+  <button class="share-btn" onclick="shareParty()">
+    💌 SHARE WITH THE GIRLS
   </button>
+
+  <div class="decor">✨ Merry Christmas & Happy New Year! ✨</div>
 
 </main>
 
 <script>
-const partyDate = new Date("2026-12-19T18:00:00+08:00").getTime();
+
+/* LIVE COUNTDOWN - MALAYSIA TIME */
+
+const partyDate =
+  new Date("2026-12-19T18:00:00+08:00").getTime();
 
 function updateCountdown() {
-  const now = Date.now();
-  const distance = partyDate - now;
+
+  const distance = partyDate - Date.now();
 
   if (distance <= 0) {
-    ["days", "hours", "minutes", "seconds"].forEach(id => {
+
+    ["days","hours","minutes","seconds"].forEach(id => {
       document.getElementById(id).textContent = "00";
     });
+
+    document.getElementById("celebration").style.display = "block";
+
     document.querySelector(".countdown-title").textContent =
       "🎉 IT'S PARTY TIME! 🎉";
+
     return;
   }
 
@@ -267,32 +328,173 @@ function updateCountdown() {
   const minutes = Math.floor((distance % 3600000) / 60000);
   const seconds = Math.floor((distance % 60000) / 1000);
 
-  document.getElementById("days").textContent = String(days).padStart(2, "0");
-  document.getElementById("hours").textContent = String(hours).padStart(2, "0");
-  document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
-  document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
+  document.getElementById("days").textContent =
+    String(days).padStart(2,"0");
+
+  document.getElementById("hours").textContent =
+    String(hours).padStart(2,"0");
+
+  document.getElementById("minutes").textContent =
+    String(minutes).padStart(2,"0");
+
+  document.getElementById("seconds").textContent =
+    String(seconds).padStart(2,"0");
 }
 
 updateCountdown();
-setInterval(updateCountdown, 1000);
+setInterval(updateCountdown,1000);
+
+
+/* FALLING SNOW */
+
+const canvas = document.getElementById("snow");
+const ctx = canvas.getContext("2d");
+
+let flakes = [];
+
+function resizeSnow() {
+
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+
+  flakes = Array.from({length:80}, () => ({
+    x: Math.random() * canvas.width,
+    y: Math.random() * canvas.height,
+    r: Math.random() * 3 + 1,
+    speed: Math.random() * 1.5 + 0.5,
+    drift: Math.random() * 0.8 - 0.4
+  }));
+}
+
+function snowAnimation() {
+
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+
+  ctx.fillStyle = "rgba(255,255,255,0.85)";
+
+  flakes.forEach(f => {
+
+    ctx.beginPath();
+    ctx.arc(f.x,f.y,f.r,0,Math.PI*2);
+    ctx.fill();
+
+    f.y += f.speed;
+    f.x += f.drift;
+
+    if(f.y > canvas.height) {
+      f.y = -5;
+      f.x = Math.random() * canvas.width;
+    }
+
+    if(f.x > canvas.width) f.x = 0;
+    if(f.x < 0) f.x = canvas.width;
+
+  });
+
+  requestAnimationFrame(snowAnimation);
+}
+
+window.addEventListener("resize",resizeSnow);
+resizeSnow();
+snowAnimation();
+
+
+/* ORIGINAL FESTIVE BELL MELODY */
+
+let audioContext = null;
+let musicPlaying = false;
+let musicTimer = null;
+let noteIndex = 0;
+
+const melody = [
+  659,659,659,
+  659,659,659,
+  659,784,523,587,659,
+  698,698,698,698,
+  698,659,659,659,
+  659,587,587,659,587,784
+];
+
+function playBell(freq) {
+
+  const osc = audioContext.createOscillator();
+  const gain = audioContext.createGain();
+
+  osc.type = "sine";
+  osc.frequency.value = freq;
+
+  gain.gain.setValueAtTime(0.0001,audioContext.currentTime);
+  gain.gain.exponentialRampToValueAtTime(
+    0.13,audioContext.currentTime+0.03
+  );
+  gain.gain.exponentialRampToValueAtTime(
+    0.0001,audioContext.currentTime+0.9
+  );
+
+  osc.connect(gain);
+  gain.connect(audioContext.destination);
+
+  osc.start();
+  osc.stop(audioContext.currentTime+0.95);
+}
+
+function toggleMusic() {
+
+  const button = document.getElementById("musicButton");
+
+  if(!musicPlaying) {
+
+    audioContext = audioContext || new
+      (window.AudioContext || window.webkitAudioContext)();
+
+    audioContext.resume();
+
+    musicPlaying = true;
+
+    button.textContent = "🔇 PAUSE CHRISTMAS BELLS";
+
+    musicTimer = setInterval(() => {
+
+      playBell(melody[noteIndex]);
+
+      noteIndex = (noteIndex+1) % melody.length;
+
+    },420);
+
+  } else {
+
+    clearInterval(musicTimer);
+
+    musicPlaying = false;
+
+    button.textContent = "🎵 PLAY CHRISTMAS BELLS";
+
+  }
+}
+
+
+/* WHATSAPP SHARING */
 
 function shareParty() {
-  const shareData = {
+
+  const data = {
     title: "Ladies' Year-End Party 2026",
-    text: "🎄🥂 Ladies!! Check out our live countdown! See you on 19 December at CEO, SS2! ❤️",
+    text: "🎄🥂 Girls!! Check out our Christmas countdown! See you at CEO, SS2! ❤️",
     url: window.location.href
   };
 
-  if (navigator.share) {
-    navigator.share(shareData).catch(() => {});
+  if(navigator.share) {
+    navigator.share(data).catch(() => {});
   } else {
     window.open(
-      "https://wa.me/?text=" +
-      encodeURIComponent(shareData.text + " " + shareData.url),
+      "https://wa.me/?text="+
+      encodeURIComponent(data.text+" "+data.url),
       "_blank"
     );
   }
 }
+
 </script>
+
 </body>
 </html>
